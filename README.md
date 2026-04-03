@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋 Abaixo estão alguns trabalhos e projetos da área de eletrotécnica e engenharia elétrica ... baseado em estudos, normas vigentes e correções.
 
 <!--
 **deyvisfreire/deyvisfreire** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
