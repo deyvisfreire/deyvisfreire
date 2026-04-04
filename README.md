@@ -1,4 +1,4 @@
-## Hi there 👋 Em "Repositories" estão alguns trabalhos e projetos da área de eletrotécnica e engenharia elétrica ... baseado em estudos, normas vigentes e correções.
+## Hi there 👋 Em "Repositories" estão alguns de meus trabalhos e projetos multidisciplinares da área de eletrotécnica e engenharia elétrica baseado em estudos, normas vigentes, apresentações e correções.
 
 <!--
 **deyvisfreire/deyvisfreire** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
